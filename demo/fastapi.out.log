@@ -1,0 +1,30 @@
+INFO:     127.0.0.1:51644 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51646 - "POST /mock-openai/v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51644 - "POST /llm/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51644 - "GET /mock-openai/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62059 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62059 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62061 - "POST /mock-openai/v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62059 - "POST /llm/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62059 - "GET /mock-openai/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62059 - "POST /llm/chat HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:62059 - "GET /mock-openai/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62059 - "GET /audit/logs?trace_id=9c322a88-7ae1-45f0-b709-b561915cfe4f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53083 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64531 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64531 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53380 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53380 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53323 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53323 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54546 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58834 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58834 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51870 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51870 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54894 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62885 - "GET /auth/login HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51309 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51309 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61911 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61911 - "GET /openapi.json HTTP/1.1" 200 OK
